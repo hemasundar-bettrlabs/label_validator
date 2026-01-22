@@ -1,0 +1,5 @@
+{
+  "name": "Label Validator",
+  "description": "Automated label compliance solution that scans artwork for allergens, regulatory requirements, and branding consistency using Gemini Vision AI.",
+  "requestFramePermissions": []
+}
